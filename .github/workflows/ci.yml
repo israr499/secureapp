@@ -23,4 +23,4 @@ jobs:
         run: npm install
 
       - name: Run Tests
-        run: ./node_modules/.bin/jest --coverage --forceExit
+        run: node node_modules/jest-cli/bin/jest.js --coverage --forceExit
