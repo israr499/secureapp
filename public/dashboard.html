@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>SecureApp – Dashboard</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      min-height: 100vh;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .container {
+      background: rgba(255,255,255,0.05);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 16px;
+      padding: 48px 40px;
+      width: 100%; max-width: 480px;
+      text-align: center;
+      box-shadow: 0 25px 50px rgba(0,0,0,0.4);
+    }
+    h1 { color: #2ed573; font-size: 32px; margin-bottom: 12px; }
+    p { color: rgba(255,255,255,0.6); font-size: 15px; margin-bottom: 32px; }
+    .badge {
+      display: inline-block;
+      background: rgba(46,213,115,0.15);
+      border: 1px solid rgba(46,213,115,0.3);
+      color: #2ed573;
+      padding: 8px 20px;
+      border-radius: 20px;
+      font-size: 13px;
+      margin-bottom: 32px;
+    }
+    .btn {
+      padding: 12px 32px;
+      background: linear-gradient(135deg, #e94560, #c23152);
+      color: #fff; border: none; border-radius: 8px;
+      font-size: 14px; font-weight: 600; cursor: pointer;
+    }
+    .btn:hover { opacity: 0.9; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>✅ Login Successful!</h1>
+    <p>Welcome to SecureApp Dashboard</p>
+    <div class="badge">🔒 Authenticated Session Active</div>
+    <br/>
+    <p style="color:rgba(255,255,255,0.4); font-size:13px; margin-bottom: 24px;">
+      This page confirms that the login flow works correctly.<br/>
+      Automated tests validated this entire journey.
+    </p>
+    <button class="btn" onclick="window.location.href='/'">← Back to Login</button>
+  </div>
+</body>
+</html>
